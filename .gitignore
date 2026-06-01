@@ -4,6 +4,9 @@ targets/
 # mcp-local-rag generated database and cache
 .mcp/
 
+# Downloaded embedding models (large binary files)
+models/
+
 # Orchestrator handoff artifacts (regenerated per run)
 .orchestrator/
 
