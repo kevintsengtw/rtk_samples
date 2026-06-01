@@ -1,0 +1,31 @@
+[
+  {
+    "filePath": "D:\\Github\\rtk_samples\\.github\\skills\\dotnet-testing-unit-test-fundamentals\\SKILL.md",
+    "chunkIndex": 2,
+    "text": "Keywords: unit test, ?桀?皜祈岫, unit testing, test fundamentals, 皜祈岫?箇?, FIRST principle, FIRST ??, 3A pattern, AAA pattern, Arrange Act Assert, Fact, Theory, InlineData, 憒?撖急葫閰? testing best practices, 撱箇??桀?皜祈岫",
+    "score": 0.3368169814348221,
+    "fileTitle": ".NET ?桀?皜祈岫?箇???"
+  },
+  {
+    "filePath": "D:\\Github\\rtk_samples\\.github\\skills\\dotnet-testing-nsubstitute-mocking\\SKILL.md",
+    "chunkIndex": 42,
+    "text": "- ?Ｙ?雿輻 NSubstitute ??xUnit 皜祈岫憿瑼?嚗*Tests.cs`嚗?- 皜祈岫?寞??萄儐 3A嚗rrange-Act-Assert嚗芋撘?,
+    "score": 0.383484423160553,
+    "fileTitle": "NSubstitute 皜祈岫?輯澈??"
+  },
+  {
+    "filePath": "D:\\Github\\rtk_samples\\.github\\skills\\dotnet-test\\references\\theory-parameter-filtering.md",
+    "chunkIndex": 43,
+    "text": "**List tests first** to understand parameter formats:",
+    "score": 0.3962711339813961,
+    "fileTitle": "Filtering xUnit Theory Tests by Parameter Values"
+  },
+  {
+    "filePath": "D:\\Github\\rtk_samples\\.github\\skills\\dotnet-testing-unit-test-fundamentals\\SKILL.md",
+    "chunkIndex": 24,
+    "text": "- 瘥葫閰行瘜敺?AAA Pattern嚗rrange-Act-Assert嚗?- 雿輻銝挾撘??嚗瘜??_??嚗?,
+    "score": 0.40459996461868286,
+    "fileTitle": ".NET ?桀?皜祈岫?箇???"
+  }
+VectorStore connection closed
+]

@@ -1,0 +1,39 @@
+{
+  // -----------------------------------------------------------------------
+  // RTK × Copilot experiment — workspace settings
+  //
+  // This workspace IS the dotnet-testing-agent-orchestration workspace.
+  // The orchestrator's .github/agents, .github/skills, .github/copilot-
+  // instructions.md, and samples/ have been copied from the reference
+  // clone under targets/ so that Copilot Chat (Agent mode) can discover
+  // them via ${workspaceFolder}.
+  // -----------------------------------------------------------------------
+
+  // --- v2.0.0 required (from orchestrator README) ---
+  "chat.customAgentInSubagent.enabled": true,
+  "github.copilot.chat.responsesApiReasoningEffort": "high",
+  "chat.agentFilesLocations": {
+    "${workspaceFolder}/.github/agents": true
+  },
+  "github.copilot.chat.agent.autopilot.enabled": true,
+
+  // --- experiment instrumentation ---
+  // Verbose JSONL into %APPDATA%/Code/User/workspaceStorage/<id>/
+  //   GitHub.copilot-chat/debug-logs/<session>/main.jsonl
+  // scripts/collect-metrics.py parses these for inputTokens/outputTokens/ttft.
+  "github.copilot.advanced": {
+    "debug.overrideLogger": true
+  },
+
+  // --- terminal auto-approve (copied from upstream .vscode/settings.json) ---
+  "chat.tools.terminal.autoApprove": {
+    "dotnet list": true
+  }
+
+  // --- RTK shim PATH injection (Phase 3 fallback; disabled by default) ---
+  // Stage A baseline MUST NOT be intercepted. Uncomment + reload window
+  // to activate the workspace-scoped shim during Stage C measurement.
+  // "terminal.integrated.env.windows": {
+  //   "PATH": "${workspaceFolder}\\shims;${env:PATH}"
+  // }
+}

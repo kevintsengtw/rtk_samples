@@ -1,0 +1,38 @@
+{
+  "stage": "A",
+  "collectedAt": "2026-05-29T08:48:40.529551+00:00",
+  "sourceLog": "C:\\Users\\kevin\\AppData\\Roaming\\Code\\User\\workspaceStorage\\53c88fd0e84e158cb755652931cae0ed\\GitHub.copilot-chat\\debug-logs\\69f4b3cd-7ff7-4dae-918d-b979626c8fc9\\main.jsonl",
+  "sessionLogCount": 10,
+  "sessionLogs": [
+    "main.jsonl",
+    "runSubagent-dotnet-testing-analyzer-call_iRu9YXHibgUeuIqjsl99Frjp.jsonl",
+    "runSubagent-dotnet-testing-analyzer-call_tLid4OZqCjtWwzTNukR4v43x.jsonl",
+    "runSubagent-dotnet-testing-executor-call_ksgW02kuo5UT9YUNhPJNjdQe.jsonl",
+    "runSubagent-dotnet-testing-executor-call_ojpzu2moaEiiygP8ZCTNQ5WV.jsonl",
+    "runSubagent-dotnet-testing-orchestrator-toolu_vrtx_01SdDwGsBfZFF5p2cnn7x2HM.jsonl",
+    "runSubagent-dotnet-testing-reviewer-call_3EkVCfFHMTlHtfjKoAmBrizk.jsonl",
+    "runSubagent-dotnet-testing-reviewer-call_fB1mIVpRJ95YAlWjQvyU1edO.jsonl",
+    "runSubagent-dotnet-testing-writer-call_8ISh8Vye99Q4eHU4sTaRj7ub.jsonl",
+    "runSubagent-dotnet-testing-writer-call_V5cQkmJzTGu4K8qzEsRTb2Qh.jsonl"
+  ],
+  "windowStart": "2026-05-29T07:51:38",
+  "windowEnd": "2026-05-29T08:04:19",
+  "note": "Run 1 baseline; manual subagent invocation; RTK=off",
+  "turn": {
+    "turnId": "2",
+    "turnStartTs": 1780041098358,
+    "turnEndTs": 1780041858981,
+    "totalDurationMs": 760623,
+    "userMessage": "請執行 .NET 單元測試前置分析，目標為 TemperatureConverter。\n\n【固定交接欄位（請勿自行猜測）】\n- solutionPath: d:\\Github\\rtk_samples\\samples\\practice\\Practice.Samples.slnx\n- targetNames: [\"TemperatureConverter\"]\n- srcProjectPath: d:\\",
+    "llmRequests": 44,
+    "totalInputTokens": 1794456,
+    "totalOutputTokens": 39867,
+    "maxInputTokens": 56098,
+    "firstTtftMs": 455,
+    "toolCalls": 63,
+    "models": [
+      "gpt-5.3-codex"
+    ]
+  },
+  "rtkGain": null
+}

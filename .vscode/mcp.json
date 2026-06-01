@@ -1,0 +1,26 @@
+{
+  // MCP server for dotnet-testing-skills (used by Writer / Reviewer
+  // subagents in the orchestrator workflow). Backed by mcp-local-rag,
+  // which exposes semantic search over the indexed skills repo.
+  //
+  // BASE_DIR points to the workspace .github/skills folder, which has
+  // been populated by copying all 29 dotnet-testing* skills from
+  // kevintsengtw/dotnet-testing-agent-skills (see README install steps).
+  //
+  // The index database is built by ingesting each dotnet-test* subfolder
+  // with mcp-local-rag's `ingest` command; see scripts in
+  //   targets/dotnet-testing-agent-orchestration/docs/mcp_local_rag/scripts/
+  "servers": {
+    "dotnet-testing-skills": {
+      "command": "npx",
+      "args": ["-y", "mcp-local-rag"],
+      "env": {
+        "BASE_DIR": "${workspaceFolder}/.github/skills",
+        "DB_PATH": "${workspaceFolder}/.mcp/dotnet-testing-skills",
+        "CACHE_DIR": "${workspaceFolder}/.mcp/cache",
+        "RAG_HYBRID_WEIGHT": "0.7",
+        "RAG_GROUPING": "similar"
+      }
+    }
+  }
+}

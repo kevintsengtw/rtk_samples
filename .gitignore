@@ -1,0 +1,27 @@
+# Reference clones — fetched by scripts; not part of this experiment repo
+targets/
+
+# mcp-local-rag generated database and cache
+.mcp/
+
+# Orchestrator handoff artifacts (regenerated per run)
+.orchestrator/
+
+# Raw per-run measurement records (keep aggregated comparison.md / report.md)
+results/stageA-*.json
+results/stageC-*.json
+results/raw/
+
+# .NET build artifacts under samples/ (regenerated per run)
+samples/**/bin/
+samples/**/obj/
+samples/**/TestResults/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
